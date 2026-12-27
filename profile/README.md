@@ -1,7 +1,7 @@
 **Infrastruktur, die läuft.**
 
-Windows Server, Virtualisierung und Backup in Ihrem Rechenzentrum. Und die Cloud dort,
-wo sie Sinn ergibt. Hier veröffentlichen wir Werkzeuge, die bei unserer Arbeit entstanden sind.
+On-Premises, hybrid oder in der Cloud: Wir planen, bauen und erneuern Windows-Server,
+Virtualisierung und Microsoft 365. Hier veröffentlichen wir Werkzeuge, die bei unserer Arbeit entstanden sind.
 
 - [vmware-to-kvm-virtio](https://github.com/masteradmin-ch/vmware-to-kvm-virtio): Windows-Server
   von VMware auf KVM umziehen, ohne Bluescreen beim ersten Start.
