@@ -1,6 +1,6 @@
 **Infrastruktur, die läuft.**
 
-Windows Server, Virtualisierung und Backup im eigenen Rechenzentrum. Und die Cloud dort,
+Windows Server, Virtualisierung und Backup in Ihrem Rechenzentrum. Und die Cloud dort,
 wo sie Sinn ergibt. Hier veröffentlichen wir Werkzeuge, die bei unserer Arbeit entstanden sind.
 
 - [vmware-to-kvm-virtio](https://github.com/masteradmin-ch/vmware-to-kvm-virtio): Windows-Server
